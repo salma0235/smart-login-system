@@ -1,0 +1,16 @@
+body{
+    background-color: #24353F;
+}
+
+
+.header{
+      box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.header a {
+  text-decoration: none;
+}
+
+.header a:hover, .login-box a:focus {
+  text-decoration: underline;
+}

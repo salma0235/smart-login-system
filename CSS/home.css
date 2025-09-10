@@ -1,0 +1,20 @@
+body{
+    background-color: #24353F;
+}
+
+.home{
+      box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1) !important;
+}
+.ico-circle i {
+ 
+ 
+ padding: 5px;
+ color:#0dcaf0 !important; 
+margin-bottom: 10px;;
+    transition: all .5s;
+}
+ .ico-circle i:hover{
+   color:white !important; 
+ 
+
+ }
